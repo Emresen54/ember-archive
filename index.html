@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Souls oyunlarının kayıt dosyalarını cihazında incele."><title>Ember Archive — Souls Save Analyzer</title><link rel="stylesheet" href="style.css"></head>
+<body data-game="auto">
+<div class="backdrop" aria-hidden="true"></div><div id="particles" aria-hidden="true"></div>
+<header class="top shell"><a class="brand" href="./"><span class="mark">◈</span><span>EMBER <b>ARCHIVE</b><small>SOULS SAVE ANALYZER</small></span></a><div class="secure"><i></i> Cihaz üzerinde analiz</div></header>
+<main class="shell">
+<nav class="game-nav" id="gameNav" aria-label="Oyun teması"></nav>
+<section class="hero"><div class="hero-content">
+<div id="world" class="world">KAYIT ARŞİVİ</div>
+<h1 id="heroTitle">Ember <em>Archive</em></h1>
+<p id="heroCaption">Yolculuğunu kayıt dosyandan keşfet.</p>
+<div id="drop" class="drop" tabindex="0" role="button" aria-label="Kayıt dosyası seç"><div class="drop-icon" aria-hidden="true">↓</div><h2>Kayıt dosyanı sürükle</h2><p id="fileHint">veya bilgisayarından seç</p><button id="choose" class="primary" type="button">Dosya seç</button><input id="file" type="file" hidden></div>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="under-drop"><span id="support">Oyun dosyanı otomatik tanır.</span><details class="help"><summary>Dosyam nerede?</summary><div id="paths"></div></details></div>
+</div></section>
+<section id="dashboard" hidden>
+<div class="section-top"><div><div class="world" id="resultGame"></div><h2 id="characterName"></h2><div id="characterMeta" class="muted"></div></div><div class="actions"><select id="slots" aria-label="Karakter seç"></select><button id="export" class="secondary">JSON indir</button></div></div>
+<div id="metrics" class="metrics"></div>
+<div class="split"><article class="panel" id="statPanel"><div class="panel-heading"><h3>Karakter özellikleri</h3></div><div id="attributes"></div></article><article class="panel"><div class="panel-heading"><h3>Kayıt bilgileri</h3></div><div id="details"></div><div class="note" id="deathNote"></div></article></div>
+<article class="panel inv" id="inventoryPanel"><div class="panel-heading"><div><h3>Envanter</h3><p id="invCount" class="muted"></p></div><div class="filters"><input id="search" placeholder="ID veya eşya ara" aria-label="Envanter ara"><select id="category" aria-label="Eşya kategorisi"><option value="">Tümü</option><option>Silah / Kalkan</option><option>Zırh</option><option>Yüzük</option><option>Eşya</option></select></div></div><div class="table-wrap"><table><thead><tr><th>Eşya / ID</th><th>Kategori</th><th>Adet</th><th>Dayanıklılık</th></tr></thead><tbody id="items"></tbody></table></div><div class="table-footer"><span id="visibleCount"></span><div><button id="prev" class="secondary">Önceki</button> <button id="next" class="secondary">Sonraki</button></div></div></article>
+</section>
+</main>
+<footer class="shell foot"><span>EMBER ARCHIVE</span><span>Kayıt dosyaların yüklenmez, değiştirilmez.</span><span>Bağımsız topluluk projesi</span></footer>
+<script type="module" src="app.mjs"></script></body></html>
